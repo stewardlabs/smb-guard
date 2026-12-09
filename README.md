@@ -1,5 +1,11 @@
 # smb-guard
 
+> **Archived (2026-12-09) — no longer maintained.** The workspace this was built for
+> moved off SMB: development now runs on a remote Linux host, and the Mac keeps a
+> one-way synchronised copy instead of mounting the tree. Both sides of the
+> deployment were removed with `uninstall.sh`. The code and the failure model are
+> left as they were at 1.7.0 for reference.
+
 Keeps a working directory mounted over SMB on a macOS host from **breaking
 silently**. It watches and remediates mount ownership on top of an automounter
 (autofs), rolls a virtual guest's clock back right after wake, and reclaims the

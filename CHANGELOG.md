@@ -7,6 +7,13 @@ In this project **the unit of compatibility is the configuration file**
 (`smb-guard.conf`) and the deployment paths. Removing a configuration key or
 changing its meaning, and moving a deployment path, are major changes.
 
+## Archived — 2026-12-09
+
+The repository is archived and no longer maintained. The workspace it protected
+stopped using an SMB mount — development moved to a remote Linux host and the Mac
+now holds a one-way synchronised copy — so the deployment was removed on both sides
+with `uninstall.sh`. 1.7.0 is the final release.
+
 ## [1.6.1] — 2026-09-14
 
 ### Fixed
